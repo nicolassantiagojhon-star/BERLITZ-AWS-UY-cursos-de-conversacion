@@ -1,0 +1,63 @@
+.seccion_cartillas{
+    background-color: #ECFAF9;
+    padding-top: 50px;
+    padding-bottom: 50px;
+
+    .card{
+        border-radius: 60px;
+        overflow: hidden;
+
+        .card-body{
+            padding: 20px 40px;
+            position: relative;
+
+            h4{
+                font-family: 'IBMPlexSans-SemiBoldItalic';
+            }
+
+            .icon{
+                position: absolute;
+                top:0;
+                transform: translateY(-50%);
+                width:50px;
+                right: 60px;
+
+                img{
+                    width: 100%;
+                    height: auto;
+                }
+            }
+
+            p.parrafo{
+                font-size: 16px;
+                line-height: 18px;
+            }
+
+            ul.list-unstyled{
+                list-style: disc;
+                padding-left: 18px;
+                li{
+                    margin-bottom: 8px;
+                }
+            }
+    
+            h5{
+                text-align: center;
+                margin-bottom: 20px;
+            }
+    
+            .btn{
+                max-width: 387px;
+                margin: 0 auto 30px;
+                display: table;
+
+                img{
+                    width: 100%;
+                    max-width: 100%;
+                    height: auto;
+                }
+            }
+        }
+
+    }
+}
