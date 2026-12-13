@@ -1340,7 +1340,7 @@ p {
     padding: 0px;
     margin-bottom: 0px; }
     .c-menu ul li {
-      margin-right: 11px;
+      margin: 0 22px;
       transition: 0.3s !important; }
       .c-menu ul li a {
         text-decoration: none;
